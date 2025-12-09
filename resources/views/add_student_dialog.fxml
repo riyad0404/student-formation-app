@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.sfapp.controller.AddStudentController"
+      spacing="10">
+    <padding>
+        <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+    </padding>
+
+    <children>
+        <Label fx:id="lblFormation" text="Formation:" />
+
+        <GridPane hgap="10" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="30" />
+                <ColumnConstraints percentWidth="70" />
+            </columnConstraints>
+            <children>
+                <Label text="ID:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <TextField fx:id="tfId" promptText="Ex: S10" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                <Label text="Nom:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <TextField fx:id="tfName" promptText="Ex: Sara" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                <Label text="Moyenne:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                <TextField fx:id="tfMoy" promptText="0..20" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+            </children>
+        </GridPane>
+
+        <HBox spacing="10">
+            <children>
+                <Button fx:id="btnSave" text="Enregistrer" onAction="#onSave" />
+                <Button fx:id="btnCancel" text="Annuler" onAction="#onCancel" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

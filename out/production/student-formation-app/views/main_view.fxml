@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.sfapp.controller.MainController">
+
+    <top>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10.0" right="10.0" bottom="10.0" left="10.0" />
+            </padding>
+            <children>
+                <Label text="Formation" />
+                <ComboBox fx:id="cbFormation" prefWidth="300" />
+                <Button fx:id="btnAdd" text="Ajouter étudiant" onAction="#onAddStudent" />
+                <Label fx:id="lblAvg" text="Moyenne Formation: -" style="-fx-font-weight: bold;" />
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tvStudents">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="150" />
+                <TableColumn fx:id="colName" text="Nom" prefWidth="250" />
+                <TableColumn fx:id="colMoy" text="Moyenne" prefWidth="120" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <Label text="Gestion des formations &amp; étudiants">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+        </Label>
+    </bottom>
+
+</BorderPane>
